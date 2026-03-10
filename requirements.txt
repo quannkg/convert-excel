@@ -1,0 +1,6 @@
+pandas
+openpyxl
+thefuzz
+python-Levenshtein
+tk
+pillow
